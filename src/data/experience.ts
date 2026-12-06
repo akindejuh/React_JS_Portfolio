@@ -91,12 +91,12 @@ export const experiences: IExperience[] = [
 export const education = {
   school: 'Federal University of Technology, Akure',
   story:
-    'I started at FUTA in 2018 in Meteorology and Climate Science and finished my first year on a 3.97. I switched to Software Engineering, rebuilt from the ground up, and graduated in 2026 with First Class Honours and a 4.68. I am also a registered Graduate Member of the Computer Professionals Registration Council of Nigeria (GMCPN).',
+    'I started at FUTA in 2018 in Meteorology and Climate Science and left with a 4.50. I switched to Software Engineering, rebuilt from the ground up, and graduated in 2026 with First Class Honours and a 4.68. I am also a registered Graduate Member of the Computer Professionals Registration Council of Nigeria (GMCPN).',
   steps: [
     {
       years: '2018 to 2022',
       field: 'Meteorology and Climate Science',
-      grade: '3.97',
+      grade: '4.50',
       note: 'where I started',
     },
     {
