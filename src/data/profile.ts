@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Michael Akindeju',
   fullName: 'Akindeju Oluwagbemiga Michael',
-  role: 'Senior Software Engineer',
+  role: 'Lead Software Engineer',
   company: 'Benmore Technologies',
   companyUrl: 'https://benmore.tech',
   location: 'Nigeria',
@@ -15,7 +15,7 @@ export const profile = {
 // The numbers a hiring manager asks about, one per beat of the keynote.
 export const stats = [
   {
-    value: '5+',
+    value: '5',
     unit: 'years',
     line: 'shipping production software for fintech, AI and consumer products, mobile to cloud.',
   },

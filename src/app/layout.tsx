@@ -10,11 +10,11 @@ const geist = Geist({
 
 const SITE = 'https://akindejuh.netlify.app';
 const DESCRIPTION =
-  'Michael Akindeju (Akindeju Oluwagbemiga) is a Senior Software Engineer (Full Stack) at Benmore Technologies who builds mobile, web and backend products end to end. 5+ years, 15+ apps shipped to 3M+ users, 2,800+ GitHub contributions, and Wòjú, a live games app for playing with friends, first built in two days with AI agents.';
+  'Michael Akindeju (Akindeju Oluwagbemiga) is a Lead Software Engineer (Full Stack) at Benmore Technologies who builds mobile, web and backend products end to end. 5 years, 15+ apps shipped to 3M+ users, 2,800+ GitHub contributions, and Wòjú, a live games app for playing with friends, first built in two days with AI agents.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: 'Michael Akindeju — Senior Software Engineer',
+  title: 'Michael Akindeju — Lead Software Engineer',
   description: DESCRIPTION,
   keywords: [
     'Akindeju',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   creator: 'Akindeju Oluwagbemiga',
   openGraph: {
     type: 'website',
-    title: 'Michael Akindeju — Senior Software Engineer',
+    title: 'Michael Akindeju — Lead Software Engineer',
     description:
       'Mobile, web and backend, shipped fast. AI writes the code; every diff is reviewed by hand.',
     url: SITE,
@@ -45,13 +45,13 @@ export const metadata: Metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Michael Akindeju — Senior Software Engineer',
+        alt: 'Michael Akindeju — Lead Software Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Michael Akindeju — Senior Software Engineer',
+    title: 'Michael Akindeju — Lead Software Engineer',
     description:
       'Mobile, web and backend, shipped fast. AI writes the code; every diff is reviewed by hand.',
     creator: '@akindejuh',

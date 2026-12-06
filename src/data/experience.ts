@@ -14,12 +14,13 @@ export const experiences: IExperience[] = [
   {
     company: 'Benmore Technologies',
     initials: 'BT',
-    role: 'Senior Software Engineer (Full Stack)',
+    role: 'Lead Software Engineer (Full Stack)',
     period: 'Nov 2025 - Present',
     description:
       'AI-powered custom software development company helping 100+ companies deploy software the right way.',
     highlights: [
-      'Built GO-180, a veteran transition platform with 25+ modules across employment, financial, housing, insurance and more',
+      'Lead engineer on client delivery: architecture, code review and release quality across projects',
+      'Built GO-180, a veteran transition platform with 25+ modules across employment, financial, housing, insurance and more, and led engineering on eVillage',
       'Migrated the platform from Heroku to AWS (VPC, RDS, Redis, S3, EC2) with zero-downtime CI/CD, cutting costs by 58%',
       'Created custom agent skills and orchestrated AI agents to speed up delivery, with rigorous code review to hold production standards',
     ],
@@ -72,23 +73,35 @@ export const experiences: IExperience[] = [
     companyColor: '#8B5CF6',
     website: 'https://provenier.com',
   },
+  {
+    company: 'Freelance',
+    initials: 'FL',
+    role: 'Software Developer',
+    period: '2021 - 2023',
+    description: 'Independent work for individual and small-business clients.',
+    highlights: [
+      'Built web and mobile apps with React, React Native and Node.js',
+      'Published open-source packages on npm, including ByteLock and react-google-cloud-translate',
+    ],
+    companyColor: '#F59E0B',
+  },
 ];
 
 // Two chapters at one school: a field switch, and a higher finish.
 export const education = {
   school: 'Federal University of Technology, Akure',
   story:
-    'I started at FUTA in 2018 in Meteorology and Climate Science and held a 4.50. In 2023 I switched to Software Engineering, rebuilt from the ground up, and graduated in 2026 with a 4.68.',
+    'I started at FUTA in 2018 in Meteorology and Climate Science and finished my first year on a 3.97. I switched to Software Engineering, rebuilt from the ground up, and graduated in 2026 with First Class Honours and a 4.68. I am also a registered Graduate Member of the Computer Professionals Registration Council of Nigeria (GMCPN).',
   steps: [
     {
-      years: '2018 to 2023',
+      years: '2018 to 2022',
       field: 'Meteorology and Climate Science',
-      grade: '4.50',
+      grade: '3.97',
       note: 'where I started',
     },
     {
-      years: '2023 to 2026',
-      field: 'B.Sc. Software Engineering',
+      years: '2022 to 2026',
+      field: 'B.Tech Software Engineering, First Class',
       grade: '4.68',
       note: 'switched fields and finished higher',
     },

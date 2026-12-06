@@ -6,7 +6,7 @@ export const woju = {
   facts: [
     { value: '2 days', label: 'to a working v1' },
     { value: '143', label: 'releases in 25 days' },
-    { value: '3', label: 'platforms: web, iOS, Android' },
+    { value: '250+', label: 'users in under 2 months' },
     { value: '1', label: 'engineer, with AI agents' },
   ],
   features: [
