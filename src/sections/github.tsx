@@ -75,7 +75,8 @@ export default function GitHub() {
         <h2 className="h2">The commit record.</h2>
         <p className={`lead ${s.lead}`}>
           {fmt(github.total)} contributions since 2022, most of them in private
-          client repos. GitHub counts them all.
+          client repos. That includes {fmt(github.work.commits)} commits from my
+          Lendsqr work account, {github.work.login}.
         </p>
 
         <ol data-years className={s.years}>

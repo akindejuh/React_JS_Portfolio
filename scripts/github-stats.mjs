@@ -3,10 +3,13 @@
 // can't fetch them live; refresh this before a deploy instead.
 import { execFileSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
-import { stdout } from 'node:process';
+import { env, stdout } from 'node:process';
 import { URL } from 'node:url';
 
 const LOGIN = 'akindejuh';
+// Lendsqr work account: its org repos are private and it left the org, so the calendar
+// shows nothing. Count its commits by search instead, with that account's own token.
+const WORK_LOGIN = 'gbemiga2540';
 const FIRST_YEAR = 2022;
 
 const gql = (query) => JSON.parse(execFileSync('gh', ['api', 'graphql', '-f', `query=${query}`], { encoding: 'utf8' })).data.user;
@@ -27,9 +30,23 @@ const cal = gql(
 const LEVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
 const weeks = cal.contributionsCollection.contributionCalendar.weeks.map((w) => w.contributionDays.map((d) => LEVEL[d.contributionLevel]));
 
+const workToken = execFileSync('gh', ['auth', 'token', '-u', WORK_LOGIN], { encoding: 'utf8' }).trim();
+const workCommits = (from, to) =>
+  JSON.parse(
+    execFileSync('gh', ['api', `search/commits?q=author:${WORK_LOGIN}+author-date:${from}..${to}&per_page=1`], {
+      encoding: 'utf8',
+      env: { ...env, GH_TOKEN: workToken },
+    }),
+  ).total_count;
+for (const y of years) {
+  y.work = workCommits(`${y.year}-01-01`, `${y.year}-12-31`);
+  y.total += y.work;
+}
+
 const out = {
   updated: now.toISOString().slice(0, 10),
   total: years.reduce((n, y) => n + y.total, 0),
+  work: { login: WORK_LOGIN, commits: years.reduce((n, y) => n + y.work, 0) },
   lastYear: cal.contributionsCollection.contributionCalendar.totalContributions,
   repos: cal.repositories.totalCount,
   years,
