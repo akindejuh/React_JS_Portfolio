@@ -15,7 +15,7 @@ export const experiences: IExperience[] = [
     company: 'Benmore Technologies',
     initials: 'BT',
     role: 'Lead Software Engineer (Full Stack)',
-    period: 'Nov 2025 - Present',
+    period: 'Dec 2025 - Present',
     description:
       'AI-powered custom software development company helping 100+ companies deploy software the right way.',
     highlights: [
