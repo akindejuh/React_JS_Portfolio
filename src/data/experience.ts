@@ -20,7 +20,8 @@ export const experiences: IExperience[] = [
       'AI-powered custom software development company helping 100+ companies deploy software the right way.',
     highlights: [
       'Lead engineer on client delivery: architecture, code review and release quality across projects',
-      'Built GO-180, a veteran transition platform with 25+ modules across employment, financial, housing, insurance and more, and led engineering on eVillage',
+      'Built the Django backend of GO-180 from scratch, a veteran transition platform with 25+ modules across employment, financial, housing, insurance and more',
+      'Contribute to eVillage, a solar-finance SaaS, and Project TeamUP, a construction collaboration platform whose web codebase I refactored before fixing bugs',
       'Migrated the platform from Heroku to AWS (VPC, RDS, Redis, S3, EC2) with zero-downtime CI/CD, cutting costs by 58%',
       'Created custom agent skills and orchestrated AI agents to speed up delivery, with rigorous code review to hold production standards',
     ],
