@@ -72,6 +72,13 @@ export default function Experience() {
             <h3 className={s.eduTitle}>Education</h3>
             <p className={s.school}>{education.school}</p>
             <p className={s.story}>{education.story}</p>
+            <p className={s.story}>
+              Published:{' '}
+              <a href={education.publication.url} target="_blank" rel="noopener noreferrer">
+                {education.publication.title}
+              </a>
+              , {education.publication.venue}
+            </p>
           </div>
           <ol className={s.steps}>
             {education.steps.map(st => (

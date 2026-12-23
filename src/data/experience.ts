@@ -93,6 +93,11 @@ export const education = {
   school: 'Federal University of Technology, Akure',
   story:
     'I started at FUTA in 2018 in Meteorology and Climate Science and left with a 4.50. I switched to Software Engineering, rebuilt from the ground up, and graduated in 2026 with First Class Honours and a 4.68. I am also a registered Graduate Member of the Computer Professionals Registration Council of Nigeria (GMCPN).',
+  publication: {
+    title: 'Face Recognition System for Class Attendance',
+    venue: 'ECAT 2026 Conference Proceedings, FUTA (with Dr. O. Agbelusi)',
+    url: 'https://doi.org/10.5281/zenodo.25390824',
+  },
   steps: [
     {
       years: '2018 to 2023',
