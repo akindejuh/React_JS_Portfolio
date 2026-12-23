@@ -30,7 +30,7 @@ export const experiences: IExperience[] = [
   {
     company: 'Lendsqr',
     initials: 'LQ',
-    role: 'Software Engineer (Mobile & Frontend)',
+    role: 'Software Engineer (Mobile & Frontend), external contractor from Dec 2025',
     period: 'Aug 2024 - Nov 2025',
     description:
       "Nigeria's leading digital lending platform serving millions of users across the lending ecosystem.",
