@@ -26,7 +26,7 @@ export const featuredProjects: IFeaturedProject[] = [
   },
   {
     name: 'DreamVC',
-    description: 'Investor Recommendation Model System that enhanced investor matching accuracy by 40% and accelerated funding timelines by 25%.',
+    description: 'Investor recommendation system and startup-assessment backend that improved investor matching accuracy by 40% and accelerated funding timelines by 25%.',
     category: 'web',
     stack: ['React.js', 'Node.js', 'AI/ML', 'TypeScript'],
     link: '#',

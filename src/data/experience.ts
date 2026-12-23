@@ -38,7 +38,7 @@ export const experiences: IExperience[] = [
       'Managed, maintained and deployed 15+ mobile apps, including Irorun and Andray Finance, serving 3M+ active users',
       'Moved SnapCash from Expo to React Native CLI for Netcore push notifications, cutting development and deployment time by over 60%',
       'Kept the primary lender web platform at 100% uptime and reduced app crashes by 40% with a uniform component system',
-      'Built a configurable form package in React Native, then shipped a Flutter version with AI agents in 3 weeks, reviewed to production standard',
+      'Contributed to a configurable form package in React Native, then fully ported it to Flutter with AI agents in 3 weeks, reviewed to production standard',
     ],
     companyColor: '#349898',
     website: 'https://lendsqr.com',
@@ -52,7 +52,7 @@ export const experiences: IExperience[] = [
       'Quality-as-a-Service product delivery company helping fintech and healthtech teams launch quality products.',
     highlights: [
       'Built the NorthQuest Financial app, improving user experience by 35%',
-      'Led a critical React Native upgrade, improving stability by 60% and cutting build failures by 90%',
+      'Led a React Native version change to stabilise the app, improving stability by 60% and cutting build failures by 90%',
       'Rebuilt navigation, reducing drop-off by 36%, and shipped onboarding and bill payments with a 98% transaction success rate',
     ],
     companyColor: '#38CB89',
@@ -67,7 +67,7 @@ export const experiences: IExperience[] = [
       'AI and data analytics startup transforming the digital landscape with cutting-edge solutions.',
     highlights: [
       'Led several high-profile projects, driving a 15% revenue increase with 96% client satisfaction',
-      'Engineered DreamVC, an investor recommendation system that improved matching accuracy by 40% and sped up funding by 25%',
+      'Engineered DreamVC’s investor recommendation system and startup-assessment backend, improving matching accuracy by 40% and speeding up funding by 25%',
       'Built Mira, a restaurant management app later acquired by Chowdeck, increasing restaurant efficiency by 42%',
     ],
     companyColor: '#8B5CF6',
